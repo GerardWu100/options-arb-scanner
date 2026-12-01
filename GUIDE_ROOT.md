@@ -39,7 +39,7 @@ ClickHouse is isolated to a one-time export script and is not used during normal
 - `docs/reference/data_contract.md`: raw-data schema and manifest contract.
 - `docs/reference/methodology.md`: formulas, conventions, split design, and metric definitions.
 - `notebooks/options_rv_pipeline_demo.ipynb`: teaching notebook that runs the same package functions used by CLI.
-- `options-arb-scanner.md`: user-authored note file. Do not modify.
+- `options-arb-scanner.md` records the author's original idea for an arbitrage scanner. Preserve this historical note. `README.md` describes the current variance forecasting project.
 
 Where to start:
 
